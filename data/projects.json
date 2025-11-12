@@ -1,0 +1,177 @@
+[
+  {
+    "title": "AlNoor EdTech",
+    "description": "LET’S GET HEALED & BUILD FUTURE TOGETHER. AlNoor EdTech bridges the gap between Islamic tradition and modern life, offering spiritually conscious, ethically grounded, and actionable educational resources.",
+    "image": "/alnooredtech.png",
+    "githubUrl": "https://github.com/Husnain-allly/Alnooredtech",
+    "demoUrl": "https://alnooredtech.com/",
+    "copyRightInfo": "© 2025 by Husnain Ali. All rights reserved.",
+    "problem": "Accessing clear, structured Islamic knowledge that is relevant to modern life can be challenging for many learners.",
+    "solution": "AlNoor EdTech provides clear answers, practical steps, and well-designed resources to help individuals build a strong foundation of faith and values.",
+    "techStack": ["React", "Node.js", "Firebase", "Tailwind CSS"],
+    "features": [
+      {
+        "title": "Spiritual Courses",
+        "description": "Access a variety of structured courses bridging traditional Islamic knowledge with modern applications."
+      },
+      {
+        "title": "Interactive Learning",
+        "description": "Engaging platform with actionable steps to implement knowledge in real life."
+      },
+      {
+        "title": "Responsive Design",
+        "description": "Works seamlessly on desktop and mobile devices."
+      }
+    ]
+  },
+  {
+    "title": "Coalpigroupsrl",
+    "description": "Coalpigroupsrl is a company specialized in the global trade of three-phase electric motors, offering reliable, high-performance, and tailor-made solutions for industrial needs.",
+    "image": "/coalpigroup.png",
+    "githubUrl": "https://github.com/Husnain-allly/Collapigroup",
+    "demoUrl": "https://coalpigroupsrl.com/",
+    "copyRightInfo": "© 2025 by Husnain Ali. All rights reserved.",
+    "problem": "Industrial clients need reliable, customized solutions for three-phase electric motors, which are hard to find globally.",
+    "solution": "Coalpigroupsrl provides a global network of high-quality motors, tailored solutions, and innovative approaches for industrial clients.",
+    "techStack": ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
+    "features": [
+      {
+        "title": "Custom Solutions",
+        "description": "Tailor-made motor solutions for various industrial needs."
+      },
+      {
+        "title": "Global Network",
+        "description": "Access to international partners for sourcing and delivery."
+      },
+      {
+        "title": "Professionalism & Reliability",
+        "description": "Strong focus on quality, innovation, and sustainable partnerships."
+      }
+    ]
+  },
+  {
+    "title": "SpecBot",
+    "description": "SpecBot is an intelligent tool that transforms sequential C/C++ code into optimized parallel code by leveraging hardware specifications. Boosts performance and reduces resource consumption.",
+    "image": "/specbot.png",
+    "githubUrl": "https://github.com/Husnain-allly/SpecBot",
+    "demoUrl": "https://youtu.be/UfYBcB5sBDk",
+    "copyRightInfo": "© 2025 by Husnain Ali. All rights reserved.",
+    "problem": "Sequential C/C++ code often does not fully utilize modern hardware capabilities, leading to inefficient performance.",
+    "solution": "SpecBot analyzes source code and applies parallelization techniques such as OpenMP to optimize performance automatically.",
+    "techStack": ["C++", "OpenMP", "Python"],
+    "features": [
+      {
+        "title": "Code Parallelization",
+        "description": "Automatically transforms sequential code into optimized parallel code."
+      },
+      {
+        "title": "Hardware-Aware Optimization",
+        "description": "Tailors parallelization to leverage available hardware efficiently."
+      },
+      {
+        "title": "Performance Boost",
+        "description": "Reduces resource consumption and execution time."
+      }
+    ]
+  },
+  {
+    "title": "Auto-Timetable-Generation",
+    "description": "Creates an optimized weekly timetable using a genetic algorithm (GA), taking into account course clashes, room availability, and professor schedules.",
+    "image": "/auto-timetable.png",
+    "githubUrl": "https://github.com/Husnain-allly/Auto-Timetable-Generation",
+    "demoUrl": "",
+    "copyRightInfo": "© 2025 by Husnain Ali. All rights reserved.",
+    "problem": "Manual timetable creation is time-consuming and prone to conflicts.",
+    "solution": "Automatically generates an optimal timetable using GA with binary encoding and fitness calculations.",
+    "techStack": ["Python", "Jupyter Notebook", "Docker"],
+    "features": [
+      {
+        "title": "Genetic Algorithm",
+        "description": "Iteratively improves timetable quality using evolutionary methods."
+      },
+      {
+        "title": "Fitness Calculation",
+        "description": "Evaluates schedules for clashes, room availability, and professor constraints."
+      },
+      {
+        "title": "Docker Deployment",
+        "description": "Environment setup via Docker for consistent execution."
+      }
+    ]
+  },
+  {
+    "title": "Sports-Hub",
+    "description": "Developed the front end of a Sports Hub application using React, with user authentication, dynamic content display, and responsive design for enhanced user interaction.",
+    "image": "/sports-hub.png",
+    "githubUrl": "https://github.com/Husnain-allly/Sports-Hub",
+    "demoUrl": "",
+    "copyRightInfo": "© 2025 by Husnain Ali. All rights reserved.",
+    "problem": "Sports enthusiasts need a centralized platform for news, scores, and vendor information.",
+    "solution": "A responsive React application with real-time updates and dynamic content to improve accessibility and engagement.",
+    "techStack": ["React", "JavaScript", "Tailwind CSS", "Firebase"],
+    "features": [
+      {
+        "title": "Live Scores & Updates",
+        "description": "Provides real-time sports news and scores."
+      },
+      {
+        "title": "User Authentication",
+        "description": "Secured access and personalized user experience."
+      },
+      {
+        "title": "Responsive Design",
+        "description": "Works seamlessly across devices."
+      }
+    ]
+  },
+  {
+    "title": "Hostel-Management-System",
+    "description": "A JavaFX-based application designed to streamline hostel operations such as room assignments, student registrations, and fee management with a layered architecture.",
+    "image": "/hostel-management.png",
+    "githubUrl": "https://github.com/Husnain-allly/Hostel-Management-System",
+    "demoUrl": "",
+    "copyRightInfo": "© 2025 by Husnain Ali. All rights reserved.",
+    "problem": "Managing hostel operations manually can lead to inefficiencies and errors in room allocation, student records, and fee tracking.",
+    "solution": "The Hostel Management System automates hostel management tasks with a JavaFX UI, OOP-based business logic, and database integration for efficiency and accuracy.",
+    "techStack": ["Java", "JavaFX", "MySQL", "OOP"],
+    "features": [
+      {
+        "title": "User Interface (UI)",
+        "description": "Developed with JavaFX and designed for intuitive navigation corresponding to each use case."
+      },
+      {
+        "title": "Business Logic Layer",
+        "description": "Implements OOP principles like encapsulation, inheritance, and polymorphism to manage core functionalities."
+      },
+      {
+        "title": "Database Integration",
+        "description": "Supports persistence through MySQL or file-based storage using a configurable persistence handler."
+      }
+    ]
+  },
+  {
+    "title": "Brick-Breaker",
+    "description": "An x86 Assembly-based game that tracks scores, manages levels, and provides player feedback. Built to run using assemblers like MASM or NASM and playable via DOSBox emulator.",
+    "image": "/brick-breaker.png",
+    "githubUrl": "https://github.com/Husnain-allly/Brick-Breaker",
+    "demoUrl": "",
+    "copyRightInfo": "© 2025 by Husnain Ali. All rights reserved.",
+    "problem": "Developing interactive games in low-level assembly requires careful memory, logic, and performance management.",
+    "solution": "Brick-Breaker demonstrates efficient assembly programming by handling player lives, levels, and score tracking within limited hardware resources.",
+    "techStack": ["x86 Assembly", "MASM", "NASM", "DOSBox"],
+    "features": [
+      {
+        "title": "Score Tracking",
+        "description": "Tracks and updates player scores in real-time."
+      },
+      {
+        "title": "Level Progression",
+        "description": "Implements multiple difficulty levels with increasing challenge."
+      },
+      {
+        "title": "User Feedback System",
+        "description": "Displays messages like 'GAME OVER' and 'PRESS ANY KEY TO PLAY' for an engaging experience."
+      }
+    ]
+  }
+]
