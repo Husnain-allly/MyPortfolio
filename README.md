@@ -42,5 +42,5 @@ The contact form sends email through [EmailJS](https://www.emailjs.com) (free ti
 This is a single-page app, so the host must serve `index.html` for every route
 (otherwise refreshing `/about` gives a 404):
 
-- **Vercel**: add a `vercel.json` with `{ "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }] }`
+- **Vercel**: already handled by `vercel.json` (it also sets the framework to Vite)
 - **Netlify**: add a `public/_redirects` file containing `/*  /index.html  200`
