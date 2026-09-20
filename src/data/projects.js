@@ -90,14 +90,15 @@ export const projects = [
       }
     ]
   },
+
   {
-    title: "Scrolls Bakery Ordering Page",
-    description: "Ordering page for scrolls., a small-batch cinnamon roll bakery in Lahore. Customers pick flavours, choose a bake day and pickup or delivery, and their order opens in WhatsApp already written out.",
-    image: "/scrolls-pk.jpg",
-    demoUrl: "https://scrolls-pk.netlify.app/",
-    copyRightInfo: "Website designed and built by Husnain Ali. The scrolls. name, photos and content belong to the business.",
-    problem: "A home bakery that only bakes Thursday to Sunday needed customers to put together a complete order (flavours, quantities, bake day, pickup or delivery) without long back-and-forth messages.",
-    solution: "A single-page ordering flow with a live order total and a bake-day picker that hands the finished order to WhatsApp, so the bakery receives every detail in one message and confirms before anything is charged.",
+    title: "Baek Ordering Page",
+    description: "Ordering page for Baek, a home bakery in Gujranwala selling handmade cookies and cinnamon rolls. Customers build a box from the menu, watch the total update as they go, and send the whole order to WhatsApp already typed out.",
+    image: "/baek.jpg",
+    demoUrl: "https://baekpakistan.netlify.app/",
+    copyRightInfo: "Website designed and built by Husnain Ali. The Baek name, photos and content belong to the business.",
+    problem: "Taking cookie and cinnamon roll orders one message at a time is slow — the baker has to ask for items, quantities, delivery or pickup, address and timing before she can even quote a total.",
+    solution: "A tap-to-add menu with quantity steppers and a live cart that collects name, phone, delivery or pickup, address and timing, then opens WhatsApp with the full order and running total already written out.",
     techStack: [
       "HTML",
       "CSS",
@@ -107,20 +108,20 @@ export const projects = [
     ],
     features: [
       {
-        title: "Flavour Picker",
-        description: "Add or remove rolls per flavour with prices and a running order total."
+        title: "Tap-to-Add Menu",
+        description: "Cookies, premium cookies and cinnamon rolls with quantity steppers and per-item pricing."
       },
       {
-        title: "Bake-Day Selection",
-        description: "Shows only upcoming Thursday-to-Sunday bake days, with orders closing the evening before each bake."
+        title: "Live Cart & Total",
+        description: "A slide-out order drawer that keeps a running total as items are added or removed."
       },
       {
-        title: "WhatsApp Checkout",
-        description: "Opens WhatsApp with the order, name, pickup/delivery details and notes already typed out."
+        title: "Order on WhatsApp",
+        description: "Sends the itemised order, customer details and total as one pre-filled WhatsApp message."
       },
       {
-        title: "Story & Reviews",
-        description: "Brand story and customer testimonials to build trust before ordering."
+        title: "Delivery or Pickup",
+        description: "Toggle between city-wide delivery and pickup, with address and preferred time captured in the same form."
       }
     ]
   },
