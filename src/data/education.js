@@ -11,13 +11,13 @@
 
 export const education = [
   {
-    date: "Starting Oct 2026",
+    date: "Oct 2026 - 2028 (expected)",
     degree: "M.Sc. Computer Science",
     school: "University of Passau",
     location: "Passau, Germany",
   },
   {
-    date: "Sep 2021 - Jun 2025",
+    date: "Aug 2021 - Jun 2025",
     degree: "B.S. Computer Science",
     school: "National University of Computer and Emerging Sciences (FAST-NUCES)",
     location: "Islamabad, Pakistan",

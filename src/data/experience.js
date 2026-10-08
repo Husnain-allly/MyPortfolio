@@ -18,10 +18,10 @@
 
 export const experience = [
   {
-    date: "Jan 2026 - Present",
+    date: "Jan 2026 - Sep 2026",
     title: "Full Stack Developer",
     company: "EvolveEdge Technologies",
-    location: "On-site | Pakistan",
+    location: "Lahore, Pakistan",
     description: "Selected product: Stammer.ai, a multi-tenant AI SaaS product.",
     points: [
       "Developed production features for a multi-tenant AI SaaS product across a React/TypeScript frontend and Django/DRF backend with PostgreSQL, Redis and asynchronous processing, owning work from implementation through production troubleshooting.",
@@ -37,9 +37,10 @@ export const experience = [
     date: "Jun 2025 - Aug 2025",
     title: "Backend / API Developer",
     company: "APIMatic",
-    location: "On-site | Pakistan",
+    location: "Islamabad, Pakistan",
     points: [
       "Developed, tested and validated SDK-generation workflows from OpenAPI specifications across JavaScript, TypeScript, Python, Java, C#, Go and Ruby, contributing to developer tooling, generated client libraries and technical documentation.",
+      "Collaborated with team members to identify and resolve software bugs, improving overall software quality.",
     ],
   },
   {

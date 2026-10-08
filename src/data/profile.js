@@ -13,21 +13,27 @@ export const profile = {
   roles: ["Full-Stack Software Engineer", "React / TypeScript Developer", "Python / Django Developer", "AI / LLM Systems"],
 
   heroIntro:
-    "Welcome to my digital corner! I build production web applications, SaaS products and AI-enabled systems, from the first requirement to production debugging.",
+    "Full-stack developer building multi-tenant AI SaaS features with React/TypeScript, Django REST Framework, PostgreSQL, Redis and WebSockets. M.Sc. Computer Science student at the University of Passau, open to Werkstudent roles.",
 
   // "Overview" section on the home page.
   overview:
-    "I’m a Full-Stack Software Engineer with 2.5 years of combined professional and hands-on software development experience building production web applications, SaaS products and AI-enabled systems. I’m strong with React, TypeScript, Node.js, Python/Django, PostgreSQL, REST APIs and Git-based development, and I’m used to owning features end to end: from requirements and implementation through testing, code review, release and production debugging. I also have hands-on experience with LLM integrations, AI-agent workflows, MCP-based tool integrations, automation and secure multi-tenant systems.",
+    "I’m a full-stack developer who has shipped production features for a multi-tenant AI SaaS product across React/TypeScript, Django REST Framework, PostgreSQL, Redis and WebSockets. I build LLM workflows with model failover, agent tools and secure OAuth-based integrations, and I’ve worked on Stripe billing, async processing, CI/CD and production debugging. I’m now studying for my M.Sc. in Computer Science at the University of Passau and am available for part-time Werkstudent work during the semester.",
 
   // "About Me" section on the about page.
   about:
-    "I’m a Full-Stack Software Engineer based in Passau, Germany. I currently work as a Full Stack Developer at EvolveEdge Technologies, building production features for Stammer.ai, a multi-tenant AI SaaS product, across a React/TypeScript frontend and a Django/DRF backend. I earned my B.S. in Computer Science from FAST-NUCES in Islamabad and am starting my M.Sc. in Computer Science at the University of Passau in October 2026.",
+    "I’m a full-stack developer based in Passau, Germany. Until September 2026 I worked as a Full Stack Developer at EvolveEdge Technologies in Lahore, building production features for Stammer.ai, a multi-tenant AI SaaS product, across a React/TypeScript frontend and a Django/DRF backend. I earned my B.S. in Computer Science from FAST-NUCES in Islamabad and started my M.Sc. in Computer Science at the University of Passau in October 2026. I’m looking for a Werkstudent role alongside my studies.",
 
   // Shown on the contact page.
-  availability: "Available for 15-20 hours/week during the semester.",
+  availability: "Open to Werkstudent roles: up to 20 hours/week during the semester, full-time during semester breaks.",
+
+  // Shown on the about page.
+  languages: [
+    { name: "English", level: "Fluent" },
+    { name: "German", level: "A1, currently learning" },
+  ],
 
   email: "husnainali2721@gmail.com",
-  phone: "+92 348 4485412",
+  phone: "+49 175 5314502",
 
   socials: {
     github: "https://github.com/Husnain-allly",

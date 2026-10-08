@@ -97,6 +97,29 @@ function Education() {
     )
 }
 
+function Languages() {
+    if (!profile.languages?.length) return null;
+    return (
+        <div className="p-4 sm:p-7">
+            <div className="text-center mb-8">
+                <div className="flex items-center gap-2 justify-center">
+                    <div className='h-[1px] w-full bg-slate-500'></div>
+                    <h2 className="text-3xl font-bold">Languages</h2>
+                    <div className='h-[1px] w-full bg-slate-500'></div>
+                </div>
+            </div>
+            <div className="grid gap-5 md:grid-cols-2">
+                {profile.languages.map((item) => (
+                    <Card key={item.name} className="p-6">
+                        <CardTitle className="text-xl">{item.name}</CardTitle>
+                        <CardDescription className="mt-2">{item.level}</CardDescription>
+                    </Card>
+                ))}
+            </div>
+        </div>
+    )
+}
+
 function HeroSection() {
     return (
         <section className={`flex flex-col items-center justify-center gap-5`}>
@@ -118,6 +141,7 @@ export default function About() {
             <AboutMe />
             <Timeline />
             <Education />
+            <Languages />
         </ContentLayout>
     )
 }
