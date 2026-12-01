@@ -35,7 +35,7 @@ export const experience = [
   },
   {
     date: "Jun 2025 - Aug 2025",
-    title: "Backend / API Developer",
+    title: "Software Engineering Intern (Backend / API)",
     company: "APIMatic",
     location: "Islamabad, Pakistan",
     points: [
@@ -44,21 +44,29 @@ export const experience = [
     ],
   },
   {
+    date: "2023 - 2025",
+    title: "Freelance Full-Stack Developer",
+    company: "Self-Employed",
+    location: "Remote",
+    description: "Delivered custom full-stack web applications, e-commerce, and client booking platforms.",
+    points: [
+      "Designed, developed, and deployed full-stack products from scratch (including AlNoor EdTech) using React, Node.js/Express, Firebase, and Tailwind CSS.",
+      "Engineered secure checkout and payment workflows (PayPal, Safepay, Cash on Delivery) with server-side validation and idempotent order handling.",
+      "Managed end-to-end client delivery, technical architecture, database schemas, responsive UI, and cloud deployment.",
+    ],
+  },
+  {
     date: "July 2024",
-    title: "First Internship",
+    title: "Software Developer Intern",
+    location: "Islamabad, Pakistan",
     description:
-      "I got my first internship as a Software Developer in the IT industry, where I learned full-stack web development and built several MERN stack projects from scratch.",
+      "Learned full-stack web development and built MERN stack applications from scratch, strengthening foundational skills in JavaScript, React, Node.js, and MongoDB.",
   },
   {
     date: "January 2023",
     title: "UI/UX Designer",
+    location: "Lahore, Pakistan",
     description:
-      "I worked remotely as a UI/UX Designer for a Lahore-based IT company for one month, where I contributed to designing intuitive and visually appealing interfaces for client projects.",
-  },
-  {
-    date: "June 2022",
-    title: "Web Programming Course",
-    description:
-      "I completed a hands-on web programming course focused on the MERN Stack, strengthening my skills in JavaScript, React, Node.js, and MongoDB through project-based learning.",
+      "Contributed to designing intuitive and visually appealing user interfaces and prototypes for client web projects.",
   },
 ];

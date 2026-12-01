@@ -35,11 +35,11 @@ export const skillGroups = [
   },
   {
     category: "AI / LLM",
-    items: ["OpenAI", "Anthropic", "xAI", "AI-agent workflows", "MCP", "Pinecone", "LLM integrations", "Real-time LLM streaming"],
+    items: ["Hybrid RAG (BM25, RRF)", "pgvector", "Ollama", "OpenAI", "Anthropic", "xAI", "AI-agent workflows", "MCP", "Pinecone", "RAG evaluation", "Real-time LLM streaming"],
   },
   {
     category: "Data & DevOps",
-    items: ["PostgreSQL", "Redis", "Firebase/Firestore", "MongoDB", "AWS S3", "PgBouncer", "Nginx", "GitHub Actions", "CI/CD"],
+    items: ["PostgreSQL", "pgvector", "Redis", "Firebase/Firestore", "MongoDB", "Docker", "AWS S3", "PgBouncer", "Nginx", "GitHub Actions", "CI/CD"],
   },
   {
     category: "Engineering",
