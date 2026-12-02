@@ -160,6 +160,7 @@
   <!-- HEADER -->
   <div class="header">
     <h1>Husnain Ali</h1>
+    <div class="contact-line" style="font-weight:600;color:#0f172a;font-size:9pt;">AI Engineer &bull; LLM Systems, RAG &amp; Agents &bull; Python/Django &middot; React/TypeScript</div>
     <div class="contact-line">
       Passau, Germany (Open to Remote across Germany & Hybrid in Munich/Bavaria) &nbsp;|&nbsp; +49 175 5314502 &nbsp;|&nbsp; <a href="mailto:husnainali2721@gmail.com">husnainali2721@gmail.com</a>
     </div>
@@ -177,7 +178,7 @@
   <div class="section">
     <div class="section-title">Profile</div>
     <p class="profile-text">
-      M.Sc. Computer Science student at the University of Passau with 1+ years of production AI SaaS experience and 2 years of freelance full-stack delivery. Experienced in building multi-provider GenAI features (OpenAI, Anthropic, xAI), Model Context Protocol (MCP) tool connectors, RAG retrieval pipelines, and robust Django REST / React systems. Available immediately, up to 20 hours/week.
+      M.Sc. Computer Science student at the University of Passau with 9 months of production AI SaaS experience (Stammer.ai) and 2+ years of freelance full-stack delivery. Experienced in building multi-provider GenAI features (OpenAI, Anthropic, xAI), Model Context Protocol (MCP) tool connectors, RAG retrieval pipelines, and robust Django REST / React systems. Available immediately, up to 20 hours/week.
     </p>
   </div>
 
@@ -196,7 +197,7 @@
     <div class="item">
       <div class="item-header">
         <div>
-          <span class="item-title">B.Sc. in Computer Science</span> &mdash; <span class="item-company">FAST-NUCES, Islamabad, Pakistan</span>
+          <span class="item-title">B.S. in Computer Science</span> &mdash; <span class="item-company">FAST-NUCES, Islamabad, Pakistan</span>
         </div>
         <div class="item-date">Aug 2021 – Jun 2025</div>
       </div>
@@ -246,7 +247,7 @@
         <div>
           <span class="item-title">Freelance Full-Stack Developer</span> &mdash; <span class="item-company">Self-Employed</span>, Remote
         </div>
-        <div class="item-date">Jan 2023 – Dec 2024</div>
+        <div class="item-date">2023 – 2025</div>
       </div>
       <ul class="bullets">
         <li>Designed, built, and shipped production web applications and client portals (e.g., Al Noor EdTech) using React, Node.js/Express, Firebase, and Tailwind CSS.</li>
@@ -261,14 +262,14 @@
     <div class="item">
       <div class="item-header">
         <div>
-          <span class="item-title">WerkFlow: Evaluated RAG for Technical Support</span> &bull; <em>Python, pgvector, Ollama, BM25</em>
+          <span class="item-title">WerkFlow: Evaluated RAG for Technical Support</span> &bull; <em>Python, pgvector, Ollama, FastAPI, MCP</em>
         </div>
         <div class="item-date"><a href="https://github.com/Husnain-allly/werkflow" target="_blank">github.com/Husnain-allly/werkflow</a></div>
       </div>
       <ul class="bullets">
-        <li>Built hybrid retrieval (BM25 + pgvector, RRF) over 28k support documents; improved Recall@5 from 0.66 to 0.71 on TechQA benchmark.</li>
-        <li>Constructed reproducible evaluation harness for retrieval, citations, and abstention; benchmarked rerankers and prompt variations.</li>
-        <li>Deployed fully local LLM answering (Qwen3 4B via Ollama) with source citations and 'not found' abstention at &euro;0 cloud cost.</li>
+        <li>Built hybrid retrieval (BM25 + pgvector, RRF) with fine-tuned embeddings over 28k support documents; Recall@5 0.66 → 0.71 and Recall@1 0.44 → 0.53 on the held-out TechQA split.</li>
+        <li>Trained a retrieval-confidence gate that abstains before calling the LLM: abstention on unanswerable questions 59% → 84%, correctly cited answers 43% → 53%, 54% fewer LLM calls (paired bootstrap, 95% CI).</li>
+        <li>Shipped a web app with human-approved AI reply drafts and audit log, plus a read-only MCP server; local Qwen3 4B via Ollama at €0 cloud cost, Docker and CI.</li>
       </ul>
     </div>
     <div class="item">

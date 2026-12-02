@@ -26,6 +26,7 @@ export const experience = [
     points: [
       "Developed production features for a multi-tenant AI SaaS product across a React/TypeScript frontend and Django/DRF backend with PostgreSQL, Redis and asynchronous processing, owning work from implementation through production troubleshooting.",
       "Built AI/LLM product capabilities across OpenAI, Anthropic and xAI, including model failover, real-time WebSocket token streaming and agent-driven workflows used in production.",
+      "Built RAG pipelines with document ingestion, web scraping and Pinecone vector retrieval to ground LLM responses in customer data.",
       "Built MCP connector infrastructure enabling AI agents to interact with external SaaS tools through OAuth 2.1, Dynamic Client Registration, PKCE and controlled tool execution.",
       "Designed REST API and integration workflows for payments, messaging and external services with authentication, idempotency, structured error handling and maintainable production behavior.",
       "Engineered transaction-safe Stripe billing and wallet workflows with PostgreSQL row locks and durable idempotency controls, validating critical behavior through integration testing and production debugging.",
@@ -54,19 +55,5 @@ export const experience = [
       "Engineered secure checkout and payment workflows (PayPal, Safepay, Cash on Delivery) with server-side validation and idempotent order handling.",
       "Managed end-to-end client delivery, technical architecture, database schemas, responsive UI, and cloud deployment.",
     ],
-  },
-  {
-    date: "July 2024",
-    title: "Software Developer Intern",
-    location: "Islamabad, Pakistan",
-    description:
-      "Learned full-stack web development and built MERN stack applications from scratch, strengthening foundational skills in JavaScript, React, Node.js, and MongoDB.",
-  },
-  {
-    date: "January 2023",
-    title: "UI/UX Designer",
-    location: "Lahore, Pakistan",
-    description:
-      "Contributed to designing intuitive and visually appealing user interfaces and prototypes for client web projects.",
   },
 ];

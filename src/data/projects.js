@@ -27,7 +27,7 @@ export const projects = [
     title: "Stammer.ai",
     role: "Full Stack & GenAI Engineer (Production)",
     date: "Jan 2026 - Sep 2026",
-    description: "A multi-tenant white-label AI agent platform. Engineered production GenAI workflows, Model Context Protocol (MCP) tool connectors, real-time token streaming, and transaction-safe Stripe billing.",
+    description: "A multi-tenant white-label AI agent platform. Engineered production GenAI workflows, RAG pipelines, Model Context Protocol (MCP) tool connectors, real-time token streaming, and transaction-safe Stripe billing.",
     image: "/bot.png",
     demoUrl: "https://stammer.ai/",
     problem: "Agencies and enterprise clients need reliable, white-label AI agents capable of securely accessing external SaaS tools, streaming responses in real time, and maintaining high availability across multiple LLM providers without vendor lock-in or downtime.",
@@ -41,6 +41,7 @@ export const projects = [
       "Redis",
       "Model Context Protocol (MCP)",
       "OpenAI / Anthropic / xAI",
+      "Pinecone (RAG)",
       "WebSockets",
       "Stripe"
     ],
@@ -48,6 +49,10 @@ export const projects = [
       {
         title: "Multi-Model Failover & Token Streaming",
         description: "Implemented real-time WebSocket token streaming with automated provider failover across OpenAI, Anthropic, and xAI to maximize agent uptime."
+      },
+      {
+        title: "RAG Knowledge Pipelines",
+        description: "Built document ingestion, web scraping and Pinecone vector retrieval pipelines so agents answer from each customer's own knowledge base."
       },
       {
         title: "Secure MCP Tool Connectors",
@@ -65,70 +70,45 @@ export const projects = [
   },
   {
     title: "WerkFlow",
-    role: "AI & RAG Engineer",
+    role: "AI & RAG Engineer (Independent Project)",
     date: "Nov 2026",
-    description: "Evaluated hybrid RAG pipeline for technical support. Combines BM25 and pgvector retrieval (RRF) over 28k documents, reproducible benchmarking on TechQA, and €0-cost local inference via Ollama.",
+    description: "Evaluated, citation-grounded RAG for technical support over 28k documents: hybrid BM25 + pgvector retrieval, fine-tuned embeddings, a confidence gate that says \"not found\" instead of guessing, a human-approval support inbox and an MCP server. Runs on a local LLM at €0 cloud cost.",
+    image: "/werkflow.png",
     githubUrl: "https://github.com/Husnain-allly/werkflow",
-    demoUrl: "https://github.com/Husnain-allly/werkflow",
-    problem: "Technical support knowledge bases face poor accuracy with naive vector retrieval, hallucinated answers lacking source citations, and steep cloud LLM API costs at scale.",
-    solution: "Engineered an evaluated hybrid RAG architecture (BM25 + pgvector with Reciprocal Rank Fusion) over 28,000 TechQA documents, pairing local Qwen3 4B inference with a rigorous evaluation harness for retrieval, citations, and abstention.",
+    problem: "Technical support knowledge bases suffer from poor retrieval with naive vector search, hallucinated answers without sources, and high cloud LLM costs. Support teams also can't let an AI send replies to customers unchecked.",
+    solution: "Built an evaluated RAG system on the NVIDIA TechQA benchmark (910 real IBM support questions, 28,481 documents). Every retrieval method is measured on a held-out split, answers carry numbered citations, a trained confidence gate abstains when evidence is weak, and AI-drafted replies are only sent after a person approves them.",
     techStack: [
       "Python",
-      "pgvector",
-      "PostgreSQL",
-      "Ollama",
+      "PostgreSQL / pgvector",
       "BM25",
       "sentence-transformers",
-      "RAG Evaluation",
-      "Qwen3"
+      "Ollama (Qwen3 4B)",
+      "FastAPI",
+      "Next.js / React",
+      "MCP",
+      "Docker",
+      "GitHub Actions"
     ],
     features: [
       {
-        title: "Hybrid Retrieval & RRF",
-        description: "Fused sparse BM25 and dense embedding search via Reciprocal Rank Fusion (RRF) over 28k support documents, boosting Recall@5 from 0.66 to 0.71 on TechQA."
+        title: "Hybrid Retrieval + Fine-Tuned Embeddings",
+        description: "Fused BM25 and pgvector search with Reciprocal Rank Fusion, then fine-tuned the bge-small embedding model on training questions: Recall@5 from 0.663 (BM25) to 0.713, and Recall@1 from 0.444 to 0.531."
       },
       {
-        title: "Reproducible Evaluation Harness",
-        description: "Built automated benchmarks measuring retrieval accuracy, citation attribution, and abstention behavior; evaluated rerankers and prompt templates."
+        title: "Confidence Gate for \"I Don't Know\"",
+        description: "A small classifier checks whether retrieval is trustworthy before calling the LLM. Abstention on unanswerable questions rose from 59% to 84%, correctly cited answers from 43% to 53%, and 54% of LLM calls were skipped (paired bootstrap, 95% CI)."
       },
       {
-        title: "Local Inference & Hallucination Guardrails",
-        description: "Deployed local Qwen3 4B answering via Ollama with strict 'not found' abstention and verifiable source citations at €0 cloud cost."
-      }
-    ]
-  },
-  {
-    title: "AlNoor EdTech",
-    role: "Freelance Full-Stack Developer",
-    description: "A full-stack web product I designed, built and deployed independently with React, Node.js/Express and Firebase, bridging Islamic tradition and modern life with structured, actionable educational resources.",
-    image: "/alnooredtech.jpg",
-    githubUrl: "https://github.com/Husnain-allly/Alnooredtech",
-    demoUrl: "https://alnooredtech.com/",
-    problem: "Accessing clear, structured Islamic knowledge that is relevant to modern life can be challenging for many learners.",
-    solution: "Designed, built and deployed a full-stack web product using React, Node.js/Express and Firebase/Firestore, implementing authentication, admin workflows, REST APIs, responsive UI features and production deployment.",
-    techStack: [
-      "React",
-      "Node.js",
-      "Express",
-      "Firebase/Firestore",
-      "Tailwind CSS"
-    ],
-    features: [
-      {
-        title: "Secure Checkout",
-        description: "Checkout across PayPal, Safepay and Cash on Delivery with server-side validation and idempotent order handling."
+        title: "Human-Approved Support Inbox",
+        description: "Web app where the AI drafts cited replies to real customer questions, a person approves or rejects them, and every decision lands in an audit log. Nothing is sent without approval."
       },
       {
-        title: "Operational Workflows",
-        description: "Courier-service integration and protected admin access for managing orders and content."
+        title: "MCP Server",
+        description: "Read-only Model Context Protocol server so Claude Desktop or any MCP client can search the knowledge base and get cited answers, with no tool able to send a customer reply."
       },
       {
-        title: "Authentication & REST APIs",
-        description: "User authentication, admin workflows and REST APIs built on Node.js/Express and Firebase/Firestore."
-      },
-      {
-        title: "Responsive Design",
-        description: "Works seamlessly on desktop and mobile devices."
+        title: "Honest Evaluation",
+        description: "Reproducible benchmarks on a held-out split, including negative results: off-the-shelf rerankers were tested and rejected because they lowered accuracy and added seconds of latency."
       }
     ]
   },
@@ -163,10 +143,43 @@ export const projects = [
       }
     ]
   },
-
-
+  {
+    title: "AlNoor EdTech",
+    role: "Freelance Full-Stack Developer",
+    description: "A full-stack web product I designed, built and deployed independently with React, Node.js/Express and Firebase, bridging Islamic tradition and modern life with structured, actionable educational resources.",
+    image: "/alnooredtech.jpg",
+    demoUrl: "https://alnooredtech.com/",
+    problem: "Accessing clear, structured Islamic knowledge that is relevant to modern life can be challenging for many learners.",
+    solution: "Designed, built and deployed a full-stack web product using React, Node.js/Express and Firebase/Firestore, implementing authentication, admin workflows, REST APIs, responsive UI features and production deployment.",
+    techStack: [
+      "React",
+      "Node.js",
+      "Express",
+      "Firebase/Firestore",
+      "Tailwind CSS"
+    ],
+    features: [
+      {
+        title: "Secure Checkout",
+        description: "Checkout across PayPal, Safepay and Cash on Delivery with server-side validation and idempotent order handling."
+      },
+      {
+        title: "Operational Workflows",
+        description: "Courier-service integration and protected admin access for managing orders and content."
+      },
+      {
+        title: "Authentication & REST APIs",
+        description: "User authentication, admin workflows and REST APIs built on Node.js/Express and Firebase/Firestore."
+      },
+      {
+        title: "Responsive Design",
+        description: "Works seamlessly on desktop and mobile devices."
+      }
+    ]
+  },
   {
     title: "Auto-Timetable-Generation",
+    role: "AI / Optimization Project",
     description: "Creates an optimized weekly timetable using a genetic algorithm (GA), taking into account course clashes, room availability, and professor schedules.",
     githubUrl: "https://github.com/Husnain-allly/Auto-Timetable-Generation",
     demoUrl: "",

@@ -11,7 +11,7 @@
 
 export const education = [
   {
-    date: "Oct 2026 - 2028 (expected)",
+    date: "Oct 2026 - Sep 2028 (expected)",
     degree: "M.Sc. Computer Science",
     school: "University of Passau",
     location: "Passau, Germany",
