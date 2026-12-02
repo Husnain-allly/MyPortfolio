@@ -75,6 +75,7 @@ export const projects = [
     description: "Evaluated, citation-grounded RAG for technical support over 28k documents: hybrid BM25 + pgvector retrieval, fine-tuned embeddings, a confidence gate that says \"not found\" instead of guessing, a human-approval support inbox and an MCP server. Runs on a local LLM at €0 cloud cost.",
     image: "/werkflow.png",
     githubUrl: "https://github.com/Husnain-allly/werkflow",
+    demoUrl: "https://werkflow.amplify.app",
     problem: "Technical support knowledge bases suffer from poor retrieval with naive vector search, hallucinated answers without sources, and high cloud LLM costs. Support teams also can't let an AI send replies to customers unchecked.",
     solution: "Built an evaluated RAG system on the NVIDIA TechQA benchmark (910 real IBM support questions, 28,481 documents). Every retrieval method is measured on a held-out split, answers carry numbered citations, a trained confidence gate abstains when evidence is weak, and AI-drafted replies are only sent after a person approves them.",
     techStack: [
